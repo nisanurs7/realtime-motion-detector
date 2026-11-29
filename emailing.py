@@ -5,7 +5,7 @@ import filetype
 
 PASSWORD = "password"
 SENDER = "e-mail"
-RECEIVER = "e-mail.com"
+RECEIVER = "e-mail"
 
 def send_email(image_path):
     print("send_email function started")
